@@ -1,0 +1,10 @@
+# Core analysis
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+
+# GIF export for the animated policy maps
+pillow>=9.5
+
+# To run the notebook (interactively or headless via nbconvert)
+jupyter>=1.0

@@ -1,0 +1,28 @@
+# Claude Code local settings - never commit
+.claude/
+
+# Local-only portfolio website copy
+website/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Word / Office temp and lock files
+~$*
+*.tmp
+
+# Original group-branded submission - kept locally, never published
+_original_submission/

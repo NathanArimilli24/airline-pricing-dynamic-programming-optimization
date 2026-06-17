@@ -1,0 +1,34 @@
+AIRLINE TICKET PRICING & OVERBOOKING - RESULTS SUMMARY
+============================================================
+
+Task 1 - Baseline overbooking (+5 seats):
+    Expected discounted profit: $41,909.75
+
+Task 2 - Optimal hard-cap overbooking limit (sweep +5 to +20):
+    Best limit: +9 seats (sell up to 109 coach tickets)
+    Best expected discounted profit: $42,171.35
+
+Task 3 - Dynamic no-sale policy (ceiling 130 coach tickets):
+    Expected discounted profit: $42,177.14
+    Gain over best hard cap: $5.79
+
+Task 4 - Sensitivity to sale probabilities (+/- perturbations):
+    Most sensitive input: FC $500 (largest profit swing $1,537.83)
+
+Task 5 - Seasonality (demand multiplier 0.75 + selling_day/730):
+    Best seasonal hard cap: +9 seats, $41,871.01
+    Seasonal no-sale policy: $41,876.97
+    Seasonality lowers hard-cap profit by $300.33
+
+Task 6 - Forward simulation (10,000 runs per policy, seasonal policies):
+    Metric                                Fixed-Cap        No-Sale
+    Mean discounted profit               $41,864.32     $41,869.67
+    Profit std dev                          $894.41        $900.91
+    Overbooked (sold > 100)                 100.00%        100.00%
+    Flights w/ kicked passengers             72.85%         74.93%
+    Avg passengers kicked off                  2.39           2.48
+    Avg overbooking cost (raw $)          $1,053.61      $1,097.64
+
+Recommendation: adopt the fixed-cap +9 policy. It captures essentially all of the
+available profit while delivering slightly better service and downside-risk outcomes
+than the more complex no-sale rule.
